@@ -6,9 +6,14 @@ SimCPR PRO runs on **iPhone, iPad and Android** phones and tablets. A **tablet**
 
 ## 📲 Download
 
+<p>
+<a href="https://apps.apple.com/app/id6759217379"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=com.simcpr.pro"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="58"></a>
+</p>
+
 | Platform | Where to get it |
 |---|---|
-| **iPhone / iPad (iOS · iPadOS)** | Search for **SimCPR PRO** on the App Store |
+| **iPhone / iPad (iOS · iPadOS)** | [Download on the App Store](https://apps.apple.com/app/id6759217379) |
 | **Android phone / tablet** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.simcpr.pro) |
 
 ---
