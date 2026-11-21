@@ -5,6 +5,7 @@
 **🚀 Getting Started**
 - [[Installation]]
 - [[Accounts and Profiles]]
+- [[Cloud and Web Portal]]
 - [[Quick Start]]
 
 **📖 User Guide**

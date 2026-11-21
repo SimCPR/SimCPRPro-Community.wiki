@@ -9,6 +9,7 @@ Use the table of contents on the right (**▸ Pages / Sidebar**) to navigate, or
 ## 🚀 New here? Start with these
 - **[[Installation]]** — install on iPhone, iPad or Android
 - **[[Accounts and Profiles]]** — cloud account or local-only instructor profile
+- **[[Cloud and Web Portal]]** — students, certificates, training centers and instructors online at simcprpro.com
 - **[[Quick Start]]** — connect a device and run your first session in minutes
 
 ## 📖 Using the app

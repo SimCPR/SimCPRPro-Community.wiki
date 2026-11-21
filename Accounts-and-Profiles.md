@@ -22,7 +22,7 @@ Forgot your password? Use **Forgot password** on the sign-in screen to get a res
 
 ## 🏫 Training centers
 
-On the **Instructor** page (menu → Instructor) you can see your instructor details and create, switch or leave a **training center**. Training center admins manage members and the invite code in the web portal.
+On the **Instructor** page (menu → Instructor) you can see your instructor details and create, switch or leave a **training center**. Training center admins manage members and the invite code in the web portal — see [[Cloud and Web Portal]].
 
 ## 📱 Local profiles
 
@@ -35,4 +35,4 @@ When you sign in to a cloud account after using the app locally, SimCPR PRO offe
 - **Keep Local Only** leaves them on the device.
 
 ---
-➡️ Also see: [[Certificates and Credits]] · [[Quick Start]]
+➡️ Also see: [[Cloud and Web Portal]] · [[Certificates and Credits]] · [[Quick Start]]

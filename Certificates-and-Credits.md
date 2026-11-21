@@ -10,7 +10,7 @@ Students who **pass an exam** can receive a **PDF CPR certificate** showing thei
 
 - A certificate must be issued **within 90 days** of the exam.
 - A certificate is **valid for 1 year**.
-- With a cloud account each certificate gets an online **verification** link.
+- With a cloud account each certificate gets an online **verification** page, and you can also issue certificates from the web portal — see [[Cloud and Web Portal]].
 
 ## 💳 Credits
 
