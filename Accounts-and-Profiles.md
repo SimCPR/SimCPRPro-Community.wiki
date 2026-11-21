@@ -26,7 +26,7 @@ On the **Instructor** page (menu → Instructor) you can see your instructor det
 
 ## 📱 Local profiles
 
-In local mode you create one or more **instructor profiles** with name, training center, country and an optional **logo** (from the device or from a URL) that appears on certificates. You can switch, delete or restore profiles, and restore a local backup. A backup does **not** include certificate PDFs.
+In local mode you create one or more **instructor profiles** with name, training center, country and a **logo** (from the device or from a URL) that appears on certificates. All fields, including the logo, are required. You can switch, delete or restore profiles, and restore a local backup. A backup does **not** include certificate PDFs.
 
 ## 🔄 Moving from local to cloud
 
