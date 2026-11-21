@@ -8,7 +8,7 @@ Students who **pass an exam** can receive a **PDF CPR certificate** showing thei
 2. Tap **Issue Certificate** and enter the student's **name, surname and date of birth**.
 3. Share the PDF (email, messaging, save to files…) from the share sheet.
 
-- A certificate must be issued **within 90 days** of the exam.
+- A certificate must be issued **within 7 days** of the exam. After that the **Issue Certificate** button is no longer shown.
 - A certificate is **valid for 1 year**.
 - With a cloud account each certificate gets an online **verification** page, and you can also issue certificates from the web portal — see [[Cloud and Web Portal]].
 

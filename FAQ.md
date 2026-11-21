@@ -44,7 +44,7 @@ Open the **Certificates** page (it refreshes purchases) or tap **Restore purchas
 With a **cloud account**, your credits follow your account. If you use the app locally, transfer to a cloud account to keep everything together. See [[Accounts and Profiles]].
 
 **How long is a certificate valid?**
-One year. It must be issued within 90 days of the exam.
+One year. It must be issued within 7 days of the exam.
 
 ---
 
