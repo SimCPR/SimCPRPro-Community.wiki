@@ -13,6 +13,16 @@ Every Fast Test and Exam is scored on four metrics, each as a percentage:
 
 A student **passes** when **all four metrics are at least 70%**. The **lowest** metric decides — a perfect depth score can't make up for poor recoil.
 
+## ⭐ Stars
+
+The lowest metric also sets the **stars** on the results and the certificate:
+
+| Lowest metric | Stars | Exam result logo |
+|---|---|---|
+| 70% or more | ⭐ | Bronze |
+| 80% or more | ⭐⭐ | Silver |
+| 90% or more | ⭐⭐⭐ | Gold |
+
 ## 🧭 Live feedback
 
 During Train and tests the app warns about shallow compressions, wrong tempo, leaning, and pauses (idle), so the student can correct straight away.

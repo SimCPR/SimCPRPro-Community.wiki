@@ -26,11 +26,15 @@ On the **Instructor** page (menu → Instructor) you can see your instructor det
 
 ## 📱 Local profiles
 
-In local mode you create one or more **instructor profiles** with name, training center, country and a **logo** (from the device or from a URL) that appears on certificates. All fields, including the logo, are required. You can switch, delete or restore profiles, and restore a local backup. A backup does **not** include certificate PDFs.
+In local mode you create one or more **instructor profiles** with name, training center, country and a **logo** that appears on certificates. All fields, including the logo, are required. Add the logo with **From Device**, which opens your files (the Files app on iPhone / iPad), or **From URL**. You can switch, delete or restore profiles, and restore a local backup. A backup does **not** include certificate PDFs.
+
+Local profiles keep their credits when you reinstall the app — see [[Certificates and Credits]].
 
 ## 🔄 Moving from local to cloud
 
-When you sign in to a cloud account after using the app locally, SimCPR PRO offers **Transfer Local Data**:
+To start using a cloud account, open **menu → Instructor** and tap **Connect to Cloud**. The sign-in screen opens; sign in or create an account there. Changed your mind? **Back to Local Mode** takes you straight back to your profile, with nothing changed.
+
+After you sign in, SimCPR PRO offers **Transfer Local Data**:
 - **Transfer to Cloud** moves your exams, certificates and remaining credits into your account.
 - **Keep Local Only** leaves them on the device.
 

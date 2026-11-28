@@ -36,7 +36,8 @@ You also need a supported CPR device — see **[[Supported Devices]]**. An inter
 | **Bluetooth** | To find and connect to your CPR device. Required. |
 | **Location** (Android 11 and lower only) | Older Android versions require it for Bluetooth scanning. The app does not use your location. |
 | **Notifications** (Android) | For purchase and app notices. |
-| **Photos** (iOS) | Only when you choose a logo image for your certificates. |
+
+Choosing a logo for your certificates opens your **files**, so no Photos permission is needed.
 
 If you declined Bluetooth by mistake, turn it on in your device's **Settings → SimCPR PRO**. See [[Troubleshooting]].
 

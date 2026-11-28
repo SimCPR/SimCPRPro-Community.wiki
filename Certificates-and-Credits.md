@@ -16,22 +16,40 @@ Students who **pass an exam** can receive a **PDF CPR certificate** showing thei
 
 **One credit = one certificate.** Fast Test and Exam need credits to run; **Train is always free**. New accounts start with 0 credits.
 
-Buy credits on the **Certificates** page (menu → Certificates), through the App Store or Google Play:
+Credits come with the **annual subscription**, on the **Certificates** page (menu → Certificates), through the App Store or Google Play:
 
 | Product | Credits |
 |---|---|
-| Credit pack | **10** |
-| Credit pack | **50** |
-| Credit pack | **100** |
-| Credit pack | **250** |
 | **Annual subscription** | **50 per year**, renews automatically; **unused credits carry over** |
+| Extra credit packs (subscribers only) | **10**, **50**, **100** or **250** |
 
 Prices are shown in the store in your local currency.
 
+### 🎁 Two weeks free
+
+The subscription starts with a **free trial of 2 weeks**:
+- During the trial **Fast Test and Exam are open**, so you can try everything with your students.
+- The trial gives **no certificates**: a passed exam shows *"No certificate during the free trial"* instead of **Issue Certificate**.
+- Your **50 credits arrive when the first paid year starts**, right after the trial. Cancel before the trial ends and you pay nothing.
+
+### ➕ Extra credits
+
+Ran out of credits during the year? Paying subscribers can buy **extra credit packs** on the Certificates page. Packs are not offered before you subscribe or during the free trial.
+
+Credits you already have **always keep working**, with or without a subscription.
+
+### 🚫 No credits left
+
+When you start a Fast Test or Exam without credits, the app explains why and offers **Subscribe** (or **Buy credits** if you already subscribe). Tap **Not now** to go back; Train stays free.
+
 ## 🔁 Restore and manage
 
-- **Restore purchases** on the Certificates page brings back purchases made with the same App Store / Google Play account.
-- **Manage** opens the store's subscription page, where you can change or cancel the subscription. The Certificates page shows the renewal or end date.
+- **Manage** opens the store's subscription page, where you can change or cancel the subscription. The Certificates page shows the renewal or end date (or the end of the free trial).
+- **Restore subscription** brings back the subscription on a new or reinstalled device, using the same App Store / Google Play account. It can't bring back credits: the stores don't keep used-up purchases.
+- Your **credits survive a reinstall**:
+  - **Cloud account:** your credits are kept online; sign in and they're back.
+  - **Local profile on iPhone / iPad:** credits are also saved in your **iCloud**. After reinstalling (or on a new device with the same Apple ID), create the instructor again with the **same first and last name** and the credits come back.
+  - **Local profile on Android:** Android's **Google backup** restores the app data when you install the app again from Google Play, if backup is on for the phone. Android backs up about once a day, so the last day's changes can be missing.
 - Refunds are handled by **Apple** or **Google** — see [[Support and Contact]].
 
 > ℹ️ In-app purchases are available on **iPhone, iPad and Android**.

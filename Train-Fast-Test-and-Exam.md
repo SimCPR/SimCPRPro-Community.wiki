@@ -14,9 +14,11 @@ Live feedback on every compression: *Depth OK / Tempo OK*, too shallow, leaning 
 ## ⏱️ Fast Test and 📝 Exam
 Open the **Test** tab and pick a mode. The student compresses until the time is up; the app then shows the result for **depth, tempo, recoil** and **compression fraction (CCF)** and whether the student **passed** — see [[Scoring]].
 
+A passed **Exam** shows the **SimCPR logo with 1 to 3 stars** (bronze, silver or gold — see [[Scoring]]); a passed Fast Test shows a green tick.
+
 Past results are under **menu → Results**. From a passed exam you can **Issue Certificate** — see [[Certificates and Credits]].
 
-> ℹ️ Fast Test and Exam need certificate credits. Without credits the app asks you to buy a pack or subscribe; **Train stays free**.
+> ℹ️ Fast Test and Exam need certificate credits. Without credits the app offers **Subscribe** (2 weeks free) or, for subscribers, **Buy credits**; tap **Not now** to go back. **Train stays free**.
 
 ---
 ➡️ Also see: [[Scoring]] · [[Certificates and Credits]] · [[Settings]]

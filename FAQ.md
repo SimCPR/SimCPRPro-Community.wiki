@@ -34,14 +34,23 @@ Yes. **Train** never uses credits. Fast Test and Exam need credits.
 **How many credits does a certificate cost?**
 One credit per certificate.
 
+**How do I get credits?**
+Subscribe on the **Certificates** page: **50 credits per year**. Subscribers can buy extra credit packs when they run out. See [[Certificates and Credits]].
+
+**Is there a free trial?**
+Yes, the subscription starts with **2 weeks free**. Fast Test and Exam are open during the trial, but it gives no certificates; your 50 credits arrive when the first paid year starts.
+
 **Do unused subscription credits expire?**
 No — unused credits **carry over** to the next year.
 
 **I bought credits but don't see them.**
-Open the **Certificates** page (it refreshes purchases) or tap **Restore purchases**, using the same store account you bought with. See [[Troubleshooting]].
+Open the **Certificates** page (it refreshes purchases), using the same store account you bought with. See [[Troubleshooting]].
+
+**Do I lose my credits if I reinstall the app?**
+No. Cloud accounts keep credits online. Local profiles get them back from iCloud (iPhone / iPad, recreate the instructor with the same name) or from Google backup (Android). See [[Certificates and Credits]].
 
 **Can I keep my credits on a new device?**
-With a **cloud account**, your credits follow your account. If you use the app locally, transfer to a cloud account to keep everything together. See [[Accounts and Profiles]].
+With a **cloud account**, your credits follow your account. On iPhone / iPad, a local profile's credits also follow your Apple ID. To keep everything together, transfer to a cloud account. See [[Accounts and Profiles]].
 
 **How long is a certificate valid?**
 One year. It must be issued within 7 days of the exam.
