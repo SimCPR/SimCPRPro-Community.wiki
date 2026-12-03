@@ -17,7 +17,7 @@ Bring the device closer, check its battery, switch it off and on, and return to 
 - Open the **Certificates** page; it refreshes your purchases.
 - Check you're signed in to the **same App Store / Google Play account** you bought with.
 - Some payments (e.g. Ask to Buy, pending payments) complete later; the credits appear once the store approves them.
-- Just subscribed? The **free trial** gives no credits; your 50 credits arrive when the first paid year starts.
+- Just subscribed? The **free trial** gives **2** credits (once per store account and device); your 50 credits arrive when the first paid year starts.
 
 ## 💳 Credits are missing after reinstalling
 - **Cloud account:** sign in again.
@@ -27,7 +27,7 @@ Bring the device closer, check its battery, switch it off and on, and return to 
 
 ## ☁️ I can't sign in
 - New accounts need **approval** first — wait for the email.
-- Use **Forgot password** to reset your password.
+- Use **Email me a code** to sign in with a 6-digit code instead of your password, or **Forgot password** to reset it.
 - If the server is unreachable, check your internet connection; you can continue offline.
 - Opened the sign-in screen by mistake from a local profile? Tap **Back to Local Mode**.
 

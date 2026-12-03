@@ -1,6 +1,6 @@
 # Certificates and Credits
 
-Students who **pass an exam** can receive a **PDF CPR certificate** showing their depth, tempo and compression-fraction scores, with your name, training center and logo.
+Students who **pass an exam** can receive a **PDF CPR certificate** showing their depth, tempo and compression-fraction scores, the **SimCPR logo with their stars** (bronze, silver or gold — see [[Scoring]]), and your name, training center and logo.
 
 ## 📜 Issuing a certificate
 
@@ -29,7 +29,8 @@ Prices are shown in the store in your local currency.
 
 The subscription starts with a **free trial of 2 weeks**:
 - During the trial **Fast Test and Exam are open**, so you can try everything with your students.
-- The trial gives **no certificates**: a passed exam shows *"No certificate during the free trial"* instead of **Issue Certificate**.
+- The trial gives **2 free certificate credits**, for real certificates. They're used before any credits you bought, and any left unused are removed when the trial ends.
+- The free credits come **once per store account and device**: a second profile or a reinstall doesn't get them again. Cloud and local instructors get the same 2.
 - Your **50 credits arrive when the first paid year starts**, right after the trial. Cancel before the trial ends and you pay nothing.
 
 ### ➕ Extra credits

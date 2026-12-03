@@ -16,6 +16,8 @@ Open the **Test** tab and pick a mode. The student compresses until the time is 
 
 A passed **Exam** shows the **SimCPR logo with 1 to 3 stars** (bronze, silver or gold — see [[Scoring]]); a passed Fast Test shows a green tick.
 
+If the student stops compressing for **15 seconds**, the Fast Test or Exam stops with the **inactivity** result.
+
 Past results are under **menu → Results**. From a passed exam you can **Issue Certificate** — see [[Certificates and Credits]].
 
 > ℹ️ Fast Test and Exam need certificate credits. Without credits the app offers **Subscribe** (2 weeks free) or, for subscribers, **Buy credits**; tap **Not now** to go back. **Train stays free**.

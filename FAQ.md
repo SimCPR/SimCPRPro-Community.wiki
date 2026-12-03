@@ -38,7 +38,7 @@ One credit per certificate.
 Subscribe on the **Certificates** page: **50 credits per year**. Subscribers can buy extra credit packs when they run out. See [[Certificates and Credits]].
 
 **Is there a free trial?**
-Yes, the subscription starts with **2 weeks free**. Fast Test and Exam are open during the trial, but it gives no certificates; your 50 credits arrive when the first paid year starts.
+Yes, the subscription starts with **2 weeks free**. Fast Test and Exam are open during the trial, and it gives **2 free certificate credits** (unused ones are removed when the trial ends). Your 50 credits arrive when the first paid year starts.
 
 **Do unused subscription credits expire?**
 No — unused credits **carry over** to the next year.
@@ -60,7 +60,10 @@ One year. It must be issued within 7 days of the exam.
 ## Accounts
 
 **Do I need an account?**
-No. You can use the app **local only**. A cloud account keeps your data across devices.
+No. Tap **Start right away** to train and test as Guest, or create a **local** profile. A cloud account keeps your data across devices.
+
+**Can I sign in without my password?**
+Yes. On the sign-in screen tap **Email me a code** and enter the 6-digit code from the email. See [[Accounts and Profiles]].
 
 **I created an account but can't sign in yet.**
 New accounts are approved by an administrator. You'll get an email to set your password once approved.

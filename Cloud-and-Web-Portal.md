@@ -70,7 +70,7 @@ If you created a training center, or an admin promoted you, a **Training Center 
 Every certificate issued with a cloud account has a **public verification page**. Anyone with the link — the student, an employer, an auditor — can open it without signing in and see:
 
 - the student's name and date of birth
-- the **Depth, Recoil, Tempo and CCF** scores and **PASS**
+- the **Depth, Recoil, Tempo and CCF** scores, the **SimCPR logo with stars** and **PASS**
 - the instructor, country, issue date and **valid until** date, and whether the certificate is still **valid**
 - the **certificate ID**, and a **Download PDF** button
 

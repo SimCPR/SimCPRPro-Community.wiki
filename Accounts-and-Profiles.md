@@ -1,13 +1,18 @@
 # Accounts and Profiles
 
-When you first open SimCPR PRO you choose how to use it:
+When you first open SimCPR PRO, the **welcome page** asks how you'd like to work:
 
 | Option | What it means |
 |---|---|
-| **Sign In / Create Account** | A **cloud account**. Your instructor details, training center, exams, certificates and credits are stored online and available on your other devices and in the web portal. |
-| **Use Without Cloud (Local Only)** | Everything stays on this device in a **local instructor profile**. No account needed. |
+| **Start right away** | Train and test now, create your profile later. The app uses a built-in **Guest** profile — see below. |
+| **Local instructor** | Everything stays on this device in a **local instructor profile**, with your name and logo on certificates. No account needed. |
+| **Cloud instructor** | Log in or register a **cloud account**. Your instructor details, training center, exams, certificates and credits are stored online and available on your other devices and in the web portal. |
 
 If the server can't be reached, the app tells you and you can continue offline.
+
+## 👤 Guest
+
+**Start right away** needs no setup. Certificates issued as Guest show **Guest Instructor**, **Guest Training Center**, a guest badge as the logo, and your device's region as the country. The Guest details can't be edited; to put your own name and logo on certificates, create a local profile or a cloud account (menu → Instructor).
 
 ---
 
@@ -18,7 +23,11 @@ If the server can't be reached, the app tells you and you can continue offline.
 3. Your account is **reviewed and approved**. You'll receive an email when that's done.
 4. Use the link in the email to **set your password**, then sign in in the app.
 
-Forgot your password? Use **Forgot password** on the sign-in screen to get a reset email.
+## 📧 Signing in with an email code
+
+No need to remember your password: on the sign-in screen, enter your email and tap **Email me a code**. Type the **6-digit code** from the email and tap **Sign In**. The code works **once**, for **10 minutes**; after 5 wrong tries, ask for a new one with **Send a new code**. **Use password** switches back to the password.
+
+Forgot your password? Use **Forgot password** on the sign-in screen to get a reset email, or simply sign in with an email code.
 
 ## 🏫 Training centers
 
